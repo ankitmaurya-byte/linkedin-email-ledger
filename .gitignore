@@ -1,0 +1,74 @@
+# -------------------------
+# Node / Backend
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.tmp/
+.temp/
+
+# Environment & secrets
+.env
+.env.*.local
+.env.local
+
+# Logs
+logs
+*.log
+*.log.*
+*.out
+*.err
+
+# Coverage & testing
+coverage/
+.nyc_output/
+
+# Output
+/tmp
+*.pid
+*.seed
+*.pid.lock
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# -------------------------
+# Chrome Extension
+# -------------------------
+# Chrome/Browser Extension build output or zipped package
+*.crx
+*.zip
+*.pem
+
+# Chrome/Edge user data
+Chrome/User Data/
+Edge/User Data/
+
+# -------------------------
+# Misc
+# -------------------------
+*.gzip
+*.gz
+*.bak
+*.old
+*.orig
+*.rej
+extension/dist/
+extension/build/
