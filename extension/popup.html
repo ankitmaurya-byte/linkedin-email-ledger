@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LinkedIn Email Ledger</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Add this into ledger</h1>
+
+    <form id="ledger-form">
+      <!-- Profile URL (read-only) -->
+      <label class="field">
+        <span class="field-label">Profile URL</span>
+        <input
+          id="profile-url"
+          name="profileUrl"
+          type="text"
+          readonly
+          class="input"
+        />
+      </label>
+
+      <!-- Email -->
+      <label class="field">
+        <span class="field-label">Email</span>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="name@example.com"
+          class="input"
+          required
+        />
+      </label>
+
+      <!-- Tags -->
+      <section class="field">
+        <span class="field-label">Tag</span>
+
+        <select id="tag-select" class="input">
+          <option value="Founder">Founder</option>
+          <option value="HR">HR</option>
+          <option value="Developer">Developer</option>
+        </select>
+
+        <div class="custom-tag-row">
+          <input
+            id="custom-tag-input"
+            type="text"
+            placeholder="Custom tag (e.g. Investor)"
+            class="input input-small"
+          />
+          <button id="add-tag-btn" type="button" class="btn btn-secondary">
+            Add tag
+          </button>
+        </div>
+      </section>
+
+      <!-- Save button + status -->
+      <section class="actions">
+        <button id="save-btn" type="submit" class="btn btn-primary">
+          Save
+        </button>
+        <span id="status-text" class="status-text"></span>
+      </section>
+    </form>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

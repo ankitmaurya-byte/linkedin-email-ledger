@@ -1,0 +1,276 @@
+/* Root container: fixed on top-right of LinkedIn */
+#le-panel-root {
+  position: fixed;
+  top: 150px;
+  left: 20px;
+  z-index: 2147483647;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Dark card */
+.le-panel {
+  width: 340px;
+  background: rgba(15, 23, 42, 0.96); /* slate-900-ish */
+  border-radius: 12px;
+  border: 1px solid #1f2937; /* slate-800 */
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(15, 23, 42, 0.8);
+  padding: 14px 16px 12px;
+  box-sizing: border-box;
+  backdrop-filter: blur(12px);
+}
+
+/* Header */
+.le-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.le-panel-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f9fafb;
+  letter-spacing: 0.01em;
+}
+
+.le-panel-subtitle {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+/* Fields */
+.le-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.le-field-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #e5e7eb;
+}
+
+/* Inputs & Selects */
+.le-input,
+.le-select {
+  padding: 7px 9px;
+  font-size: 12px;
+  border-radius: 8px;
+  border: 1px solid #374151; /* slate-700 */
+  background-color: #111827; /* slate-900 */
+  outline: none;
+  box-sizing: border-box;
+  color: #f9fafb;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    background-color 0.16s ease;
+}
+
+.le-textarea {
+  padding: 7px 9px;
+  font-size: 12px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background-color: #111827;
+  outline: none;
+  box-sizing: border-box;
+  color: #f9fafb;
+  resize: vertical;
+  min-height: 56px;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    background-color 0.16s ease;
+}
+
+.le-input::placeholder,
+.le-select::placeholder,
+.le-textarea::placeholder {
+  color: #6b7280; /* slate-500 */
+}
+
+.le-input:focus,
+.le-select:focus,
+.le-textarea:focus {
+  border-color: #7f56d9;
+  box-shadow:
+    0 0 0 1px rgba(127, 86, 217, 0.45),
+    0 0 0 4px rgba(88, 28, 135, 0.35);
+  background-color: #020617; /* slightly darker */
+}
+
+.le-input[readonly] {
+  background-color: #020617;
+  color: #9ca3af;
+}
+
+/* Horizontal rows */
+.le-custom-tag-row,
+.le-custom-field-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+/* Buttons */
+.le-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.05s ease,
+    color 0.15s ease;
+}
+
+/* Primary button – purple */
+.le-btn-primary {
+  background: linear-gradient(135deg, #7f56d9, #6d28d9);
+  color: #f9fafb;
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.8),
+    0 0 0 1px rgba(129, 140, 248, 0.55);
+}
+
+.le-btn-primary:hover {
+  background: linear-gradient(135deg, #6d28d9, #5b21b6);
+}
+
+.le-btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: 0 0 0 1px rgba(129, 140, 248, 0.7);
+}
+
+.le-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+  box-shadow: none;
+}
+
+/* Secondary button – dark gray */
+.le-btn-secondary {
+  background-color: #111827;
+  color: #e5e7eb;
+  border: 1px solid #374151;
+}
+
+.le-btn-secondary:hover {
+  background-color: #020617;
+}
+
+.le-btn-secondary:active {
+  transform: translateY(1px);
+}
+
+/* Footer actions */
+.le-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+/* Status text */
+.le-status {
+  font-size: 11px;
+  color: #9ca3af;
+  white-space: nowrap;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: right;
+}
+
+.le-status--success {
+  color: #4ade80; /* green-400 */
+}
+
+.le-status--error {
+  color: #f97373; /* red-400 */
+}
+
+/* Custom fields list */
+.le-custom-fields-list {
+  margin-top: 6px;
+  max-height: 88px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+/* Scrollbar subtle */
+.le-custom-fields-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.le-custom-fields-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.le-custom-fields-list::-webkit-scrollbar-thumb {
+  background: #4b5563; /* slate-600 */
+  border-radius: 999px;
+}
+
+/* Custom field pill */
+.le-custom-field-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 999px;
+  background: radial-gradient(circle at top left, #1f2937, #020617);
+  border: 1px solid #374151;
+  margin-bottom: 4px;
+}
+
+.le-custom-field-text {
+  flex: 1;
+  margin-right: 4px;
+  color: #e5e7eb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Remove button (×) */
+.le-custom-field-remove {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  color: #9ca3af;
+  padding: 0 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.le-custom-field-remove:hover {
+  color: #f97373;
+}
+
+/* Small responsive tweak for narrower screens */
+@media (max-width: 1200px) {
+  .le-panel {
+    width: 310px;
+  }
+}
